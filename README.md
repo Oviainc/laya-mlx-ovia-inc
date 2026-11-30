@@ -1,4 +1,84 @@
-> **Ovia Inc fork** — We maintain this fork of [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx), the native MLX runtime for Laya typed decision models — 7–14 ms short decisions on Apple silicon, with no text generation, PyTorch, or cloud API. We evaluate it alongside our laya fork for fast, local decision layers in agent systems. Upstream credit: the laya-mlx authors. License: Apache-2.0 (see LICENSE). The upstream project is documented below.
+# Ovia Inc: Laya MLX (fork of mizorewww/laya-mlx)
+
+![Ovia Inc — Laya MLX playing Snake, every move decided by a local typed decision at original speed](docs/assets/snake-demo.gif)
+
+We maintain this fork of [mizorewww/laya-mlx](https://github.com/mizorewww/laya-mlx), the native MLX runtime for Laya typed decision models: open weight typed decisions running natively on Apple silicon, with no text generation, no PyTorch, and no cloud API, as the upstream text below states. Upstream credit: the laya-mlx authors. Licence: Apache-2.0 (see LICENSE).
+
+**Our main site:** https://oviainc.github.io/ai-services/
+
+**Upstream repository:** https://github.com/mizorewww/laya-mlx
+
+## What this is
+
+The local runtime seat of the decision models group in our collection, paired with the Laya decision engine seat:
+
+- The complete upstream project at the fork point: a Python package (pip install laya-mlx) that loads a Laya checkpoint and returns typed answers (choice, score, and yes/no) through a small local API.
+- Latency as the headline property, in upstream's own measured terms: 13.4 ms median end to end for a short English typed decision, and 7.4 ms with the multilingual checkpoint, with zero output tokens.
+- A defined local shape: Apple silicon, Python 3.11 or newer, macOS 14 or newer, a one time checkpoint download, and fully local inference after that load.
+- A working demonstration that doubles as a benchmark surface: the Snake demo in the upstream text, where every move calls Laya, plus the benchmark documents linked from the upstream header.
+
+Upstream carries about 7,138 stars at the time of this pass. Upstream also ships a Chinese edition of its README, linked here as upstream provides it: [README.zh-CN.md](https://github.com/mizorewww/laya-mlx/blob/main/README.zh-CN.md).
+
+## Story
+
+Laya MLX opened as a public project under mizorewww on September 19, 2026, one day after the Laya engine itself opened. The origin preserved in this repository is the deployment question that follows a decision model: a typed decision is only useful at 10 ms scale if the runtime is local, light, and present on the machine where the work happens. The answer here is a native MLX port: the same typed decisions, running on Apple silicon without a server, a cloud account, or a heavy framework.
+
+We forked the project on September 24, 2026, at the September 22, 2026 snapshot (tip commit 0a85951), into the decision models group of the Oviainc collection. In role, this fork is the local runtime seat: the on-device half of the Laya pair, beside the engine seat (laya-ovia-inc) and the trainable family (kev-ovia-inc, which also runs on MLX among its targets).
+
+What we evaluate here is local decision making in practice:
+
+- **Latency on real hardware**: the upstream median figures reproduced on our own Apple silicon hosts, for short and multilingual decisions, under repeated load.
+- **Local fit**: install size, first load download, memory use, and offline behaviour against the local and no cost operating rule we apply to evaluation tooling.
+- **Parity with the engine seat**: the same questions through Laya and through Laya MLX: where answers differ, and whether the difference tracks the checkpoint or the runtime.
+- **Demo as evidence**: the Snake loop as a visible latency and stability check, read beside the separate one question API benchmark, exactly as upstream separates them.
+
+Where the project fits our work:
+
+- **AI agents**: a direct fit: a decision step that can run inside a local agent loop on a Mac, with no network round trip at the decision point.
+- **Context engineering**: a direct fit: routing and compaction decisions taken locally, at the speed the surrounding loop already runs.
+- **Business intelligence and data**: scoring and classifying records on the machine that holds them, a shape that suits sensitive or offline data work.
+- **Virtual production**: a lighter fit: on-set and on-location decision support on a laptop, where connectivity is not assumed.
+
+## Languages
+
+Upstream ships a Chinese edition of its README (linked in the What this is section above) and no French or Spanish edition, so the French and Spanish editions of the Ovia section follow here; the upstream body below stands in its original English.
+
+### OVIA en français
+
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. Laya MLX figure sur l'étagère des modèles de décision de notre collection comme l'exécution locale : des décisions typées natives sur Apple silicon, en 7 à 14 ms selon le point de contrôle, sans génération de texte ni appel au nuage. Nous évaluons la latence sur nos propres machines, la parité avec le moteur Laya et le comportement hors ligne.
+
+### OVIA en español
+
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. Laya MLX está en el estante de modelos de decisión de nuestra colección como la ejecución local: decisiones tipadas nativas en Apple silicon, en 7 a 14 ms según el punto de control, sin generación de texto ni llamada a la nube. Evaluamos la latencia en nuestras propias máquinas, la paridad con el motor Laya y el comportamiento sin conexión.
+
+## Modifications by Ovia Inc
+
+Documentation only. Upstream code and content are unchanged from the fork point, except for documentation added by us: a short fork note on October 30, 2026, replaced by this expanded treatment (Ovia section, story, picture, language editions, and repository details) on November 30, 2026. Where a later commit in this repository says otherwise, that commit governs.
+
+## Sync status
+
+Moderately stale, by the numbers of this pass. This fork carries the September 22, 2026 snapshot (tip commit 0a85951) plus documentation commits of our own. A cross-repository compare at this pass records the fork as ahead by 1 documentation commit and behind by 86 commits, at merge base 0a85951, with upstream still active on November 30, 2026. No sync was applied in this pass; a reviewed sync is recommended in the rotation ledger, ideally decided together with the Laya engine seat.
+
+## Related repositories
+
+- [ai-services](https://github.com/Oviainc/ai-services): our flagship site: AI agents, machine learning in production, and AI products for business
+- [laya-ovia-inc](https://github.com/Oviainc/laya-ovia-inc): the decision engine seat: typed decisions in a single forward pass, in 100+ languages
+- [kev-ovia-inc](https://github.com/Oviainc/kev-ovia-inc): the trainable small decision model family, built on Qwen3.5
+- [AnyJev-ovia-inc](https://github.com/Oviainc/AnyJev-ovia-inc): the conversion route: any large model turned into a decision model, with no training
+
+## Working with us
+
+Start from our site: https://oviainc.github.io/ai-services/: the contact form there is the fastest way to reach us.
+
+## Licence
+
+Apache-2.0, as recorded in the LICENSE file in this fork and upstream. Upstream credit remains with the laya-mlx authors.
+
+---
+
+Ovia Inc: Artificial Intelligence and Context Engineering. Based in Canada, working wherever the work is.
+
+---
 
 # Laya-MLX
 
