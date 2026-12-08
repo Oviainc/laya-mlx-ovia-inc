@@ -45,11 +45,11 @@ Upstream ships a Chinese edition of its README (linked in the What this is secti
 
 ### OVIA en français
 
-OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des technologies qui répondent, apprennent, créent, immergent, protègent et durent, le tout géré de bout en bout. Laya MLX figure sur l'étagère des modèles de décision de notre collection comme l'exécution locale : des décisions typées natives sur Apple silicon, en 7 à 14 ms selon le point de contrôle, sans génération de texte ni appel au nuage. Nous évaluons la latence sur nos propres machines, la parité avec le moteur Laya et le comportement hors ligne.
+OVIA est un studio et un laboratoire qui conçoit, construit et exploite des technologies pour tous, dans tous les domaines : des systèmes qui répondent, apprennent, créent, immergent, sécurisent et durent, le tout géré de bout en bout. Laya MLX figure sur l'étagère des modèles de décision de notre collection comme l'exécution locale : des décisions typées natives sur Apple silicon, en 7 à 14 ms selon le point de contrôle, sans génération de texte ni appel au nuage. Nous évaluons la latence sur nos propres machines, la parité avec le moteur Laya et le comportement hors ligne.
 
 ### OVIA en español
 
-OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: tecnología que responde, aprende, crea, sumerge, protege y perdura, todo gestionado de principio a fin. Laya MLX está en el estante de modelos de decisión de nuestra colección como la ejecución local: decisiones tipadas nativas en Apple silicon, en 7 a 14 ms según el punto de control, sin generación de texto ni llamada a la nube. Evaluamos la latencia en nuestras propias máquinas, la paridad con el motor Laya y el comportamiento sin conexión.
+OVIA es un estudio y un laboratorio que diseña, construye y opera tecnología para cualquier persona, en cualquier dominio: sistemas que responden, aprenden, crean, sumergen, aseguran y perduran, todo gestionado de principio a fin. Laya MLX está en el estante de modelos de decisión de nuestra colección como la ejecución local: decisiones tipadas nativas en Apple silicon, en 7 a 14 ms según el punto de control, sin generación de texto ni llamada a la nube. Evaluamos la latencia en nuestras propias máquinas, la paridad con el motor Laya y el comportamiento sin conexión.
 
 ## Modifications by Ovia Inc
 
